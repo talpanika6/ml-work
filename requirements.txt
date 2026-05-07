@@ -1,0 +1,11 @@
+torch<=2.5.1
+transformers<=4.49.0
+transformer-lens<=2.10.0
+scikit-learn<=1.6.0
+matplotlib<=3.8.3
+accelerate<=0.35.0
+plotly<=6.0.0
+jupyter
+pandas<=2.2.3
+peft<=0.13.0
+datasets<=3.0.0
